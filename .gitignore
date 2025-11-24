@@ -1,0 +1,23 @@
+# .gitignore 内容示例：
+
+# 忽略测试视频文件
+*.mp4
+*.avi
+*.mov
+
+# 忽略转录结果文件
+*.txt
+!README.txt
+
+# 忽略配置文件（可能包含敏感信息）
+cookies.txt
+config.ini
+
+# 忽略系统文件
+.idea/
+__pycache__/
+*.pyc
+
+# 忽略下载的临时文件
+downloads/
+temp/
